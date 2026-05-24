@@ -1,0 +1,27 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Live Event Stream</div>
+      <div class="card-subtitle">{{ (count$ | async)?.toLocaleString() }} events today</div>
+    </div>
+    <div class="rxjs-badge">
+      <span class="live-pulse"></span> RxJS
+    </div>
+  </div>
+  <div class="live-feed">
+    <div
+      class="feed-item"
+      *ngFor="let ev of events$ | async; trackBy: trackById">
+      <div class="feed-avatar" [style.background]="ev.bg" [style.color]="ev.color">
+        {{ ev.initials }}
+      </div>
+      <div class="feed-info">
+        <div class="feed-action">{{ ev.name }} · {{ ev.action }}</div>
+        <div class="feed-time">just now</div>
+      </div>
+      <span class="feed-badge" [style.background]="ev.bg" [style.color]="ev.color">
+        {{ ev.type }}
+      </span>
+    </div>
+  </div>
+</div>

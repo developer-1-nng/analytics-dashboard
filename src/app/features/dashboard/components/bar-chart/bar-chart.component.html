@@ -1,0 +1,17 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Revenue by Category</div>
+      <div class="card-subtitle">Cross-filter: click a bar to drill down</div>
+    </div>
+    <div class="filter-info">{{ filterLabel }}</div>
+  </div>
+  <div class="legend">
+    <span class="legend-item" *ngFor="let c of categories">
+      <span class="legend-sq" [style.background]="c.color"></span>{{ c.name }}
+    </span>
+  </div>
+  <div class="chart-wrap">
+    <canvas #barCanvas role="img" aria-label="Horizontal bar chart showing revenue by product category">Revenue by category</canvas>
+  </div>
+</div>

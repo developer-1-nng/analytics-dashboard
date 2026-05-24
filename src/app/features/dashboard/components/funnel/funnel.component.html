@@ -1,0 +1,17 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div class="card-title">Conversion Funnel</div>
+    <div class="card-subtitle">User journey stages</div>
+  </div>
+  <div class="funnel-stages">
+    <div class="funnel-stage" *ngFor="let s of stages">
+      <div class="funnel-label-row">
+        <span class="funnel-label">{{ s.label }}</span>
+        <span class="funnel-count">{{ s.count.toLocaleString() }}</span>
+      </div>
+      <div class="funnel-bar-bg">
+        <div class="funnel-bar" [style.width.%]="s.percentage" [style.background]="s.color"></div>
+      </div>
+    </div>
+  </div>
+</div>

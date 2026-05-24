@@ -1,0 +1,22 @@
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="nav-dot"></span>
+    AnalyticsPro
+    <span class="nav-sub">/ Overview</span>
+  </div>
+  <div class="nav-right">
+    <div class="live-indicator">
+      <span class="live-pulse"></span> Live
+    </div>
+    <div class="range-filter">
+      <button
+        *ngFor="let r of ranges"
+        class="range-btn"
+        [class.active]="(activeRange$ | async) === r"
+        (click)="setRange(r)">
+        {{ r.toUpperCase() }}
+      </button>
+    </div>
+    <div class="nav-badge">↑ 12.4%</div>
+  </div>
+</nav>

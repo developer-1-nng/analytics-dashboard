@@ -1,0 +1,19 @@
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+}
+.card-header { margin-bottom: 12px; }
+.card-title  { font-size: 13px; font-weight: 600; color: var(--text); }
+.card-subtitle { font-size: 11px; color: var(--text3); margin-top: 2px; }
+.chart-wrap  { position: relative; height: 170px; width: 100%; canvas { width: 100% !important; } }
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: center;
+}
+.legend-item { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text2); }
+.legend-sq   { width: 9px; height: 9px; border-radius: 2px; }

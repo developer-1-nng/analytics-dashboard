@@ -1,0 +1,31 @@
+<app-navbar></app-navbar>
+
+<main class="dashboard">
+
+  <!-- KPI GRID -->
+  <section class="kpi-grid" aria-label="Key performance indicators">
+    <app-kpi-card
+      *ngFor="let card of kpiCards$ | async"
+      [card]="card">
+    </app-kpi-card>
+  </section>
+
+  <!-- MAIN CHARTS ROW -->
+  <section class="chart-row" aria-label="Revenue and device charts">
+    <app-main-chart></app-main-chart>
+    <app-donut-chart></app-donut-chart>
+  </section>
+
+  <!-- BOTTOM ROW -->
+  <section class="bottom-row" aria-label="Traffic, funnel, and live events">
+    <app-traffic-table></app-traffic-table>
+    <app-funnel></app-funnel>
+    <app-live-feed></app-live-feed>
+  </section>
+
+  <!-- FULL WIDTH BAR CHART -->
+  <section aria-label="Revenue by category">
+    <app-bar-chart></app-bar-chart>
+  </section>
+
+</main>

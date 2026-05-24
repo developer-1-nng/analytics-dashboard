@@ -1,0 +1,17 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Traffic by Device</div>
+      <div class="card-subtitle">Current period breakdown</div>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <canvas #donutCanvas role="img" aria-label="Donut chart: Desktop 48%, Mobile 36%, Tablet 16%">Desktop 48%, Mobile 36%, Tablet 16%</canvas>
+  </div>
+  <div class="legend">
+    <span class="legend-item" *ngFor="let d of devices">
+      <span class="legend-sq" [style.background]="d.color"></span>
+      {{ d.label }} {{ d.val }}%
+    </span>
+  </div>
+</div>

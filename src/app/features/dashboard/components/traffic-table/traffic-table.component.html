@@ -1,0 +1,34 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div class="card-title">Traffic Sources</div>
+    <div class="card-subtitle">Top acquisition channels</div>
+  </div>
+  <table class="traffic-table">
+    <thead>
+      <tr>
+        <th>Source</th>
+        <th>Share</th>
+        <th>Users</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of sources">
+        <td>
+          <div class="source-name">
+            <span class="src-dot" [style.background]="s.color"></span>
+            {{ s.name }}
+          </div>
+        </td>
+        <td>
+          <div class="bar-cell">
+            <span class="bar-bg">
+              <span class="bar-fill" [style.width.%]="s.percentage" [style.background]="s.color"></span>
+            </span>
+            {{ s.percentage }}%
+          </div>
+        </td>
+        <td>{{ s.users.toLocaleString() }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

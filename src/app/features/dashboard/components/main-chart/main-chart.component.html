@@ -1,0 +1,30 @@
+<div class="chart-card">
+  <div class="card-header">
+    <div>
+      <div class="card-title">Revenue &amp; Sessions</div>
+      <div class="card-subtitle">Daily performance metrics</div>
+    </div>
+    <div class="chart-tabs">
+      <button
+        *ngFor="let m of modes"
+        class="tab-btn"
+        [class.active]="activeMode === m.key"
+        (click)="switchMode(m.key)">
+        {{ m.label }}
+      </button>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span class="legend-item" *ngIf="activeMode !== 'sessions'">
+      <span class="legend-sq" style="background:#3b82f6"></span>Revenue
+    </span>
+    <span class="legend-item" *ngIf="activeMode !== 'revenue'">
+      <span class="legend-sq" style="background:#06b6d4"></span>Sessions
+    </span>
+  </div>
+
+  <div class="chart-wrap">
+    <canvas #chartCanvas role="img" aria-label="Line chart showing daily revenue and sessions">Daily revenue and sessions</canvas>
+  </div>
+</div>

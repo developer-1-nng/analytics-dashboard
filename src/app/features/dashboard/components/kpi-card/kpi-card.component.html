@@ -1,0 +1,6 @@
+<div class="kpi-card" [ngClass]="card.accentColor">
+  <div class="kpi-label">{{ card.label }}</div>
+  <div class="kpi-value">{{ card.value }}</div>
+  <div class="kpi-delta" [ngClass]="card.direction">{{ card.delta }}</div>
+  <svg #sparkCanvas class="kpi-spark" width="60" height="24" aria-hidden="true"></svg>
+</div>
